@@ -40,6 +40,26 @@ When an LLM is given strict line-by-line rules, it produces nearly the same song
 - **Everything else should change from song to song:** verse length, line length and rhythm, rhyme pattern, song structure (order of the gender verses, intro/outro, extra or shorter sections), the chorus shape, and the angle of the song (a story, a dialogue, a complaint, a love song, a list of plans…).
 - **Don't give the LLM an earlier song as an example.** It will copy the structure. Give it the principles instead, and ask it to make the song clearly different from the previous ones.
 
+### Suno style prompt
+- **Every song file has a "Suno style" block** to paste into Suno's style field.
+- **Two parts: a short changing part first** (genre, a few instruments, tempo, mood), **then the fixed clarity part**, the same in every song:
+
+```
+energetic male lead in a warm mid-range with clipped, rhythmic staccato phrasing, clear crisp German diction, vocals loud and upfront, female backing vocals and short female call-outs in English answered by the male lead in German, polished radio production, simple melodic verses, very repetitive singalong chorus
+```
+
+- **Male-driven: the male voice sings all German.** A female lead was much harder to understand in tests, so female voices are backing only.
+- **Word pairs are a duo:** the female voice sings the English cue, the male lead answers with the German, each on its own tagged line:
+  ```
+  [Female] the brake —
+  [Male] die Bremse,
+  ```
+  If Suno ignores the tags, put the English in parentheses instead, e.g. `(the brake) die Bremse,`, which Suno tends to sing as a backing vocal.
+- **Simple and catchy beats nice genres.** The song should stick even for someone with no music taste. Stick to a small pool of singalong styles: dance-pop, German electro-pop, Schlager-pop, party pop-rock anthem, 90s Eurodance, disco-pop, catchy mid-tempo pop.
+- **Tempo about 100–128 BPM.**
+- **Variety comes from rotating that pool, the mood and the song's story**, not from unusual genres. Don't use the same style twice in a row.
+- **No rap sections, no artist names.**
+
 ### Which words may appear around the target words
 - **Song order is learning order** (A1-01, A1-02 … B1-92).
 - The words around the target words come from: the words already known, all lower levels, and earlier songs of the same level. Reusing earlier songs' words also brings them back for repetition.
