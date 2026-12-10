@@ -23,6 +23,7 @@ Learn the vocabulary for A1–B1, plus the grammar for those levels, through cat
 1. **Word pair first, then a sentence.** For example, "the heating — die Heizung", then a German sentence that uses the word. The pair teaches the article; the sentence shows the word in use.
 2. **One gender per verse:** a *der* verse, a *die* verse, a *das* verse. A gender with many words can get two verses.
 3. **Verbs (and other words) go in their own section**, usually the bridge.
+4. **Fixed order in every song: der → die → das → verbs → other words** (adjectives, adverbs …), then list verses. The position in the song becomes a memory hook: a word from the start of the song is *der*. A gender with many words can get two verses in a row; a missing gender is skipped. Intro, choruses and bridges can sit anywhere between them.
 
 ### Words per song
 - We tested 15 against 25 new words per song. **15 is better to listen to → standard is about 15 new words per song.**
@@ -37,7 +38,7 @@ Learn the vocabulary for A1–B1, plus the grammar for those levels, through cat
 ### Variety: songs must differ (important)
 When an LLM is given strict line-by-line rules, it produces nearly the same song every time with only the words swapped. That makes the songs blur together and hurts learning. So:
 - **The rules above are principles, not a rigid template.** Fixed: English → German pairs with articles, sentences, one gender per verse, about 15 words, grammar in the chorus as real sentences.
-- **Everything else should change from song to song:** verse length, line length and rhythm, rhyme pattern, song structure (order of the gender verses, intro/outro, extra or shorter sections), the chorus shape, and the angle of the song (a story, a dialogue, a complaint, a love song, a list of plans…).
+- **Everything else should change from song to song:** verse length, line length and rhythm, rhyme pattern, song structure (intro/outro, where the choruses fall, extra or shorter sections; the der → die → das → verbs order stays fixed), the chorus shape, and the angle of the song (a story, a dialogue, a complaint, a love song, a list of plans…).
 - **Don't give the LLM an earlier song as an example.** It will copy the structure. Give it the principles instead, and ask it to make the song clearly different from the previous ones.
 
 ### Suno style prompt
@@ -45,16 +46,11 @@ When an LLM is given strict line-by-line rules, it produces nearly the same song
 - **Two parts: a short changing part first** (genre, a few instruments, tempo, mood), **then the fixed clarity part**, the same in every song:
 
 ```
-energetic male lead in a warm mid-range with clipped, rhythmic staccato phrasing, clear crisp German diction, vocals loud and upfront, female backing vocals and short female call-outs in English answered by the male lead in German, polished radio production, simple melodic verses, very repetitive singalong chorus
+energetic male lead in a warm mid-range with clipped, rhythmic staccato phrasing, clear crisp German diction, vocals loud and upfront, female backing vocals, polished radio production, simple melodic verses, very repetitive singalong chorus
 ```
 
-- **Male-driven: the male voice sings all German.** A female lead was much harder to understand in tests, so female voices are backing only.
-- **Word pairs are a duo:** the female voice sings the English cue, the male lead answers with the German, each on its own tagged line:
-  ```
-  [Female] the brake —
-  [Male] die Bremse,
-  ```
-  If Suno ignores the tags, put the English in parentheses instead, e.g. `(the brake) die Bremse,`, which Suno tends to sing as a backing vocal.
+- **Male lead, female backing vocals.** A female lead was much harder to understand in tests, so female voices are backing only.
+- **No per-line voice tags** (`[Male]`, `[Female]`): Suno ignores them. Word pairs stay on one line: `the brake — die Bremse,`
 - **Simple and catchy beats nice genres.** The song should stick even for someone with no music taste. Stick to a small pool of singalong styles: dance-pop, German electro-pop, Schlager-pop, party pop-rock anthem, 90s Eurodance, disco-pop, catchy mid-tempo pop.
 - **Tempo about 100–128 BPM.**
 - **Variety comes from rotating that pool, the mood and the song's story**, not from unusual genres. Don't use the same style twice in a row.
