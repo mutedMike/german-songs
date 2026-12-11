@@ -723,7 +723,7 @@ FALSE,A2,der,der Antwortbogen,answer sheet,Noun,School & learning,,-,,,,A2-08
 FALSE,A2,der,der Anzug,suit,Noun,Clothes & looks,,¨-e,Mein Mann muss sich einen neuen Anzug kaufen.,,,A2-10
 FALSE,A2,die,die Apotheke,pharmacy,Noun,Body & health,,-n,Das Medikament bekommen Sie in der Apotheke.,,,A2-12
 FALSE,A2,der,der Apparat,device; extension (phone),Noun,Communication & media,,-e,Was machen wir mit deinem alten Apparat?,,,A2-05
-FALSE,A2,der,der Arbeitstag,working day,Noun,Work & career,,-e,,,der Werktag,A2-35
+FALSE,A2,der,der Arbeitstag,working day,Noun,Work & career,,-e,,,,A2-35
 FALSE,A2,,sich ärgern,to be annoyed,Verb,Feelings & opinions,,,"Warum ärgerst du dich? - Ich ärgere mich, weil das Wetter schlecht ist.","ärgert, ärgerte, hat geärgert",,A2-27
 FALSE,A2,,arm,poor,Other,Describing things,,,"Sie haben nicht viel Geld, sie sind arm.",,,A2-28
 FALSE,A2,der,der Artikel,article,Noun,School & learning,,-,"Im Deutschen gibt es drei Artikel: der, die und das.",,,A2-32
@@ -820,7 +820,7 @@ FALSE,A2,,dünn,thin,Other,Describing things,,,Das Buch ist sehr dünn.,,,A2-43
 FALSE,A2,das,das E-Book,e-book,Noun,Communication & media,,-s,Liest du lieber E-Books oder Bücher aus Papier?,,,A2-29
 FALSE,A2,,echt,"real, genuine",Other,Describing things,,,Ist das Bild ein echter Picasso?,,,A2-04
 FALSE,A2,,egal,"all the same, doesn't matter",Other,Feelings & opinions,,,Das ist mir egal.,,,A2-03
-FALSE,A2,,eigeneigentlich,own; actually,Other,Grammar words,,,Nicht alle Kinder haben ein eigenes Zimmer.,,,A2-22
+FALSE,A2,,eigen-,own,Other,Grammar words,,,Nicht alle Kinder haben ein eigenes Zimmer.,,,A2-22
 FALSE,A2,,ein paar,a few,Other,Numbers & amounts,,,Wir fahren ein paar Tage ans Meer.,,,A2-23
 FALSE,A2,,einig-,some,Other,Numbers & amounts,,,In diesem Text sind einige Fehler.,,,A2-23
 FALSE,A2,das,das Einkaufszentrum,shopping centre,Noun,Shopping & money,,-en,Kommst du morgen mit ins Einkaufszentrum?,,,A2-38
@@ -1695,8 +1695,7 @@ FALSE,B1,die,die Ehe,marriage,Noun,People & family,,-n,Sie hat zwei Kinder aus e
 FALSE,B1,das,das Ehepaar,married couple,Noun,People & family,die Ehe,-e,Das Ehepaar unter uns hat zwei Kinder.,,,B1-22
 FALSE,B1,,eher,rather; earlier,Other,Grammar words,,,Ich stehe meist eher auf als mein Mann.,,,B1-12
 FALSE,B1,,ehrlich,honest,Other,Feelings & opinions,,,Sie ist ein ehrlicher Mensch.,,,B1-04
-FALSE,B1,,eigen-,own,Other,Grammar words,,,Fast jedes Kind hat ein eigenes Zimmer.,,,B1-25
-FALSE,B1,,eigentlich,actually,Other,Grammar words,,,"Wir wollten eigentlich Freunde besuchen, aber dann sind wir doch zu Hause geblieben.",,,B1-40
+FALSE,A2,,eigentlich,actually,Other,Grammar words,,,"Wir wollten eigentlich Freunde besuchen, aber dann sind wir doch zu Hause geblieben.",,,A2-22
 FALSE,B1,,sich eignen,to be suitable,Verb,Describing things,,,Dieses Hotel eignet sich besonders für Familien mit Kindern.,"eignet sich, eignete sich, hat sich geeignet",,B1-42
 FALSE,B1,die,die Eile,hurry,Noun,Time,eilen,,Ich bin sehr in Eile,,,B1-46
 FALSE,B1,,eilen,to hurry; to be urgent,Verb,Time,,,Es eilt sehr.,"eilt, eilte, hat/ist geeilt",,B1-46
@@ -2118,8 +2117,8 @@ FALSE,B1,,interessant,interesting,Other,Free time & culture,sich interessieren,,
 FALSE,B1,,interessiert,interested,Other,Free time & culture,sich interessieren,,Mein Nachbar zieht nächsten Monat aus.,,,A2-01
 FALSE,B1,,interkulturell,intercultural,Other,Society & politics,,,Wir haben in der Sprachschule ein interkulturelles Fest gefeiert.,,,B1-03
 FALSE,B1,,inzwischen,meanwhile,Other,Time,,,Herr Müller kommt gleich zurück.,,,B1-46
-FALSE,B1,,irgendirgendein,some (any),Other,Grammar words,,,"Was für einen Saft möchten Sie? – Ganz egal, irgendeinen.",,,B1-25
-FALSE,B1,,irgendwann,sometime,Other,Grammar words,irgendirgendein,,Ich habe Sie irgendwann schon mal gesehen.,,,B1-25
+FALSE,B1,,irgendein,some (any),Other,Grammar words,,,"Was für einen Saft möchten Sie? – Ganz egal, irgendeinen.",,,B1-25
+FALSE,B1,,irgendwann,sometime,Other,Grammar words,irgend-,,Ich habe Sie irgendwann schon mal gesehen.,,,B1-25
 FALSE,B1,,sich irren,to be mistaken,Verb,Feelings & opinions,,,Du irrst dich.,"irrt sich, irrte sich, hat sich geirrt",,B1-32
 FALSE,B1,das,das Jahrhundert,century,Noun,Time,,-e,,,,B1-18
 FALSE,B1,,jährlich,yearly,Other,Time,,,,,,B1-70
@@ -2487,7 +2486,7 @@ FALSE,B1,die,die Politik,politics,Noun,Society & politics,,,Ich interessiere mic
 FALSE,B1,der,der Politiker,politician,Noun,Society & politics,die Politik,-,"Weißt du, wie dieser Politiker heißt?",,die Politikerin,B1-87
 FALSE,B1,,politisch,political,Other,Society & politics,die Politik,,Ich diskutiere mit meinem Mann oft über politische Probleme.,,,B1-87
 FALSE,B1,,populär,popular,Other,Describing things,,,Diese Musik ist bei Jugendlichen populär.,,,B1-84
-FALSE,B1,das,das Portemonnaie/Port-,"wallet, purse",Noun,Shopping & money,,,Ich habe nur Kleingeld in meinem Portemonnaie.,,,B1-68
+FALSE,B1,das,das Portemonnaie/Portmonee,"wallet, purse",Noun,Shopping & money,,,Ich habe nur Kleingeld in meinem Portemonnaie.,,,B1-68
 FALSE,B1,,positiv,positive,Other,Describing things,,,Wir haben eine positive Nachricht für Sie.,,,B1-14
 FALSE,B1,der,der Praktikant,intern,Noun,Work & career,das Praktikum,-en,Bei dieser Firma habe ich zwei Jahre als Praktikantin gearbeitet.,,die Praktikantin,A1-18
 FALSE,B1,die,die Präsentation,presentation,Noun,Work & career,präsentieren,-en,Die Schülerin hat für ihre Präsentation eine gute Note bekommen.,,,B1-65
@@ -2695,7 +2694,7 @@ FALSE,B1,,sparsam,thrifty,Other,Shopping & money,sparen,,Wir haben fünf Kinder.
 FALSE,B1,,spätestens,at the latest,Other,Time,spät,,Ich muss spätestens um 9 Uhr bei der Arbeit sein.,,,A1-02
 FALSE,B1,,Speise-/-speise,food- / -course (Vorspeise),Other,Food & drink,,,"Als Vorspeise nehme ich eine Suppe, aber dafür nehme ich keine Nachspeise. (D, A)",,,B1-34
 FALSE,B1,der,der Speisewagen,dining car,Noun,Food & drink,Speise-/-speise,-,Wo ist der Speisewagen?,,,B1-34
-FALSE,B1,der,der Spezialist,specialist,Noun,Food & drink,Speise-/-speise,-en,Mein Arzt hat mich zur Spezialistin geschickt.,,die Spezialistin,B1-34
+FALSE,B1,der,der Spezialist,specialist,Noun,Body & health,,-en,Mein Arzt hat mich zur Spezialistin geschickt.,,die Spezialistin,B1-81
 FALSE,B1,,speziell,special,Other,Describing things,,,Ich suche einen ganz speziellen Ring für meine Freundin.,,,B1-42
 FALSE,B1,der,der Spiegel,mirror,Noun,Home & living,,-,"Ich möchte gerne sehen, wie mein Kleid sitzt.",,,B1-57
 FALSE,B1,der,der Spieler,player,Noun,Free time & culture,spielen,-,Für dieses Spiel braucht man zwei bis vier Spieler.,,die Spielerin,A1-37
@@ -2866,7 +2865,7 @@ FALSE,B1,die,die Überschrift,headline,Noun,Communication & media,,-en,Der Artik
 FALSE,B1,der,der Übersetzer,translator,Noun,School & learning,übersetzen,-,Meine Tochter möchte als Übersetzerin arbeiten.,,die Übersetzerin,A2-08
 FALSE,B1,die,die Überstunde,overtime (hour),Noun,Work & career,,-n,Ich muss heute Überstunden machen.,,,B1-41
 FALSE,B1,,übertragen,to transfer; to broadcast,Verb,Communication & media,,,,"überträgt, übertrug, hat übertragen",,B1-72
-FALSE,B1,,überübertreiben,to exaggerate,Verb,Communication & media,,,Ein bisschen Sport ist gesund.,"übertreibt, übertrieb, hat übertrieben",,B1-86
+FALSE,B1,,übertreiben,to exaggerate,Verb,Communication & media,,,Ein bisschen Sport ist gesund.,"übertreibt, übertrieb, hat übertrieben",,B1-86
 FALSE,B1,die,die Überweisung,bank transfer; referral,Noun,Shopping & money,überweisen,-,Sie können bar oder per Überweisung bezahlen.,,,A1-30
 FALSE,B1,,sich überzeugen,to convince oneself,Verb,Feelings & opinions,,,Ihr Vorschlag überzeugt mich gar nicht.,"überzeugt, überzeugte, hat überzeugt",,B1-56
 FALSE,B1,die,die Überzeugung,conviction,Noun,Feelings & opinions,sich überzeugen,-en,Wie bist du zu dieser Überzeugung gekommen?,,,B1-56
@@ -3157,3 +3156,18 @@ FALSE,B1,,zweifeln,to doubt,Verb,Feelings & opinions,,,"Ich zweifle nicht daran,
 FALSE,B1,die,die Zweitsprache,second language,Noun,School & learning,die Sprache,-n,Deutsch ist seine Zweitsprache.,,,A1-33
 FALSE,B1,die,die Zwiebel,onion,Noun,Food & drink,,-n,Eine Zwiebel in kleine Stücke schneiden und zusammen mit dem Fleisch braten.,,,B1-76
 FALSE,B1,,sich zwingen,to force oneself,Verb,Everyday actions,,,Bitte zwing mich nicht etwas zu essen.,"zwingt, zwang, hat gezwungen",,B1-29
+FALSE,A1,,Sie (formal),you (formal),Other,Grammar words,,,Wie heißen Sie?,,,A1-17
+FALSE,A1,der,der Ehemann,husband,Noun,People & family,,¨-er,Das ist mein Ehemann.,,,A1-28
+FALSE,A2,die,die Mama,mum,Noun,People & family,die Mutter,-s,,,,A1-28
+FALSE,A2,der,der Papa,dad,Noun,People & family,der Vater,-s,,,,A1-44
+FALSE,A2,der,der Werktag,working day (Mon–Sat),Noun,Work & career,der Arbeitstag,-e,,,,A2-35
+FALSE,A2,der,der Ehepartner,spouse,Noun,People & family,,-,Bringen Sie bitte Ihren Ehepartner mit.,,die Ehepartnerin,A2-16
+FALSE,B1,,besitzen,to own,Verb,Shopping & money,,,Meine Eltern besitzen noch viele Musikkassetten.,"besitzt, besaß, hat besessen",,B1-68
+FALSE,B1,das,das Altenheim,"old people's home, care home",Noun,People & family,,-e,Meine Freundin ist Pflegerin in einem Altenheim.,,,B1-22
+FALSE,B1,das,das Altersheim,old people's home (same as Altenheim),Noun,People & family,das Altenheim,-e,,,,B1-22
+FALSE,B1,der,der Flur,hallway,Noun,Home & living,,-e,Wir warten draußen im Flur.,,,B1-05
+FALSE,B1,der,der Pilz,mushroom,Noun,Food & drink,,-e,,,,B1-76
+FALSE,B1,die,die Philosophie,philosophy,Noun,School & learning,,-n,,,,B1-67
+FALSE,B1,,irgend-,"some- (irgendwo, irgendwann …)",Other,Grammar words,,,,,,B1-25
+FALSE,B1,,über-,"over- (übermorgen, überall …)",Other,Grammar words,,,,,,B1-86
+FALSE,B1,,Spezial-,special- (Spezialgebiet …),Other,Body & health,der Spezialist,,,,,B1-81
