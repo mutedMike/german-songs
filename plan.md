@@ -51,8 +51,12 @@ energetic male lead in a warm mid-range with clipped, rhythmic staccato phrasing
 
 - **Male lead, female backing vocals.** A female lead was much harder to understand in tests, so female voices are backing only.
 - **No per-line voice tags** (`[Male]`, `[Female]`): Suno ignores them. Word pairs stay on one line: `the brake — die Bremse,`
-- **Simple and catchy beats nice genres.** The song should stick even for someone with no music taste. Stick to a small pool of singalong styles: dance-pop, German electro-pop, Schlager-pop, party pop-rock anthem, 90s Eurodance, disco-pop, catchy mid-tempo pop.
-- **Tempo about 100–128 BPM.**
+- **Simple and catchy beats nice genres.** The song should stick even for someone with no music taste. Stick to a small pool of singalong styles:
+  - high energy: dance-pop, German electro-pop, party pop-rock anthem, 90s Eurodance, disco-pop
+  - mid energy: modern acoustic pop, catchy mid-tempo pop, summer pop, acid jazz funk (Jamiroquai-like: wah-wah guitar, Rhodes, string stabs), mid-tempo pop-rock, gospel-pop, worship-pop anthem (made for singing along)
+- **No Schlager, nothing folky:** no whistling, no campfire or country feel. Acoustic guitar is welcome as modern acoustic pop: rhythmic strumming, percussive guitar taps, loop-pedal feel, soft beat (Ed Sheeran-like; describe the sound, Suno blocks artist names).
+- **Mix the energy:** not too many pumping songs in a row; whole batches can be mid energy.
+- **Tempo about 90–128 BPM.**
 - **Variety comes from rotating that pool, the mood and the song's story**, not from unusual genres. Don't use the same style twice in a row.
 - **No rap sections, no artist names.**
 
