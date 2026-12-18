@@ -24,6 +24,7 @@ Learn the vocabulary for A1–B1, plus the grammar for those levels, through cat
 2. **One gender per verse:** a *der* verse, a *die* verse, a *das* verse. A gender with many words can get two verses.
 3. **Verbs (and other words) go in their own section**, usually the bridge.
 4. **Fixed order in every song: der → die → das → verbs → other words** (adjectives, adverbs …), then list verses. The position in the song becomes a memory hook: a word from the start of the song is *der*. A gender with many words can get two verses in a row; a missing gender is skipped. Intro, choruses and bridges can sit anywhere between them.
+5. **No intro.** Every song starts straight with the first verse; Suno generates intros badly. An outro is fine.
 
 ### Words per song
 - We tested 15 against 25 new words per song. **15 is better to listen to → standard is about 15 new words per song.**
